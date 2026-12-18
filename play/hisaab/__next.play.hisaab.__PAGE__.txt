@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1hpecl1lmsik_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/37doqzsm011-m.js"
+6:"/_next/static/chunks/2z8dq9bk8ciq6.js"
+7:I[59967,["$2","$5","$6"],"TopBar"]
+8:I[14446,["$2","$5","$6"],"Word"]
+9:I[22016,["$2","$5","$6"],""]
+a:I[14842,["$2","$5","$6"],"RemixPanel"]
+13:I[27620,["$2","$5","$6"],"Hisaab"]
+14:I[33740,["$2","$5","$6"],"Contact"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/11b8xooiznhgg.css","style"]
+:HL["/_next/static/chunks/248_s-dj8fp4u.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{"children":["$","$L9",null,{"href":"/play/","children":["$","$L8",null,{"k":"toy.back","children":"All my toys"}]}]}],["$","main",null,{"style":{"--toy":"#e0457b"},"children":[["$","div",null,{"className":"khata DTnNmG_head","children":[["$","h1",null,{"className":"DTnNmG_title","children":["$","$L8",null,{"k":"toy.hisaab","children":"Hisaab"}]}],["$","p",null,{"className":"hand undefined","children":["$","$L8",null,{"k":"toy.hisaab.hook","children":"A proper GST invoice with a pay-by-UPI QR. Nothing leaves your browser."}]}]]}],["$","$L13",null,{}]]}],["$","$L14",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/37doqzsm011-m.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2z8dq9bk8ciq6.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$c"}}]]
+10:[["children",{"s":"hisaab","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"play","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11b8xooiznhgg.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/248_s-dj8fp4u.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1hpecl1lmsik_.js","async":true}]],["$","html",null,{"lang":"en","className":"z3Xlcq_variable E4X-la_variable dzRpaW_variable","children":["$","body",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"@font-face{font-family:\"cust01\";src:url(\"/fonts/cust01.ttf\") format(\"truetype\");size-adjust:100%;font-display:swap}@font-face{font-family:\"cust02\";src:url(\"/fonts/cust02.ttf\") format(\"truetype\");size-adjust:122%;font-display:swap}@font-face{font-family:\"cust03\";src:url(\"/fonts/cust03.ttf\") format(\"truetype\");size-adjust:175%;font-display:swap}"}}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"khata","style":{"minHeight":"100svh","display":"grid","alignContent":"center","justifyItems":"start","gap":"2rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2.4rem, 8vw, 6rem)","maxWidth":"14ch","lineHeight":1.04},"children":["$","$L8",null,{"k":"lost.title","children":"This page doesn't exist. Nobody has ever reported a bug in it."}]}],["$","$L9",null,{"className":"ticket","href":"/play/","children":["$","$L8",null,{"k":"lost.play","children":"Play with something instead"}]}]]}]],[]]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f9fc"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hisaab | baWra11"}],["$","meta","1",{"name":"description","content":"I build websites and apps, and I have opinions about yours. Drive my life story, then play with my toys."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.3tfd2lyedwwp-.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$c"}},"u":"$@1f","b":"yB1nAh472UmAa6uiXy1zs"}
+17:null
+c:300
+1f:true
+c:C
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+1e:"$undefined"
+18:"$undefined"
