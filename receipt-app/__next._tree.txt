@@ -9,4 +9,4 @@
 :HL["/_next/static/media/e2eb92961356f776-s.p.2115tu4m4whjv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"receipt-app","h":96,"c":"$Q2"}]]
-0:{"b":"1B9yreWv5Igzn9Nq1pQFR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CuGBM3hVYHG6gkzJF9Djx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
